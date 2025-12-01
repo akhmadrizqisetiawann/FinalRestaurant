@@ -1,0 +1,9 @@
+Makanan|Bakmi Polos|20000|0
+Makanan|Bakmi Ceker|30000|0
+Makanan|Bakmi Pangsit|35000|0
+Makanan|Bakmi Spesial|50000|0
+Minuman|Es Teh|10000|0
+Minuman|Jus Jeruk|10000|0
+Minuman|Kopi Hitam|8000|0
+Minuman|Air Mineral|3000|0
+Makanan|Bakso Bakar|24000|0
